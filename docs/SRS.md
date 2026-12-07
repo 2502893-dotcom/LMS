@@ -6,7 +6,7 @@
 | Version | Date | Author | Approver | Change |
 |---|---|---|---|---|
 | 0.1 | 03-Jan | Your Name | | Initial draft |
-
+| 1.0 | 20-Jan | Your Name | Library Director | Baseline approved |
 ## Requirements
 
 | ID | Requirement | MoSCoW | Source | Acceptance criteria | Status |
